@@ -15,7 +15,7 @@ Also you should set up a _work_dir_.
 # Create your first project!
 <img src="https://github.com/udavdasha/alnalyser/blob/master/images/wiki/01_input.png" alt="Input panel image">
 
-Paste unaligned sequences in FASTA format into the right panel of the **"Input"** frame and press **"Align now!"** button. If _muscle_ was identified correctly by the script, you will soon see aligned sequences in the left panel. Check the console part to ensure that everything is OK.
+Paste unaligned sequences in FASTA format into the right panel of the **"Input"** frame and press **"Align now!"** button. If _muscle_ was identified correctly by the script, you will soon see aligned sequences in the left panel. Check the console part to ensure that everything is OK. Here you can enter some parameters for _muscle_: number of iterations (maxiters) and penalties for gap insersion (gapopen) and gap extension (gapextend). **Note that the last two options must be negative values in order to obtain meaningfull result!** They also affect the resulting alignment very much.
 
 Here you can use any sequence names (so long as they remain in FASTA format), but I strongly suggest to use specifically shortened names. You can obtain them with the **"Format converter"** frame. See the corresponding page for more details.
 
