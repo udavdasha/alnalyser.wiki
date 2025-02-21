@@ -8,5 +8,5 @@ This software is aimed to help in a daily routine work of a bioinformatician who
 
 Please visit our web page for other bioinformatical tools and more info: http://boabio.belozersky.msu.ru/en/scientific-group
 
-**Acknowledgements**
+# Acknowledgements
 Creation of this tool was supported by the Dmitry Zimin's Dynasty Foundation, grant for young biologists, 2014
